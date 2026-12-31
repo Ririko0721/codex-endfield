@@ -1,0 +1,157 @@
+{
+  "id": "codex-endfield",
+  "name": "终末地终端 · Endfield",
+  "version": "2.6.0",
+  "description": "武陵 · 青瓷屏扇 / 帝江号。日夜双色，细线版框与屏扇动效。Alt + Shift + W 切换。",
+  "engines": {
+    "codexpp": 1
+  },
+  "renderer": [
+    "renderer.js"
+  ],
+  "permissions": {
+    "routes": []
+  },
+  "config": {
+    "opening": {
+      "type": "select",
+      "title": "HAKAMORI 启动动画 · Alt + Shift + H 重播",
+      "default": "on",
+      "options": [
+        {
+          "value": "on",
+          "label": "自动播放约 10 秒"
+        },
+        {
+          "value": "off",
+          "label": "仅手动播放"
+        }
+      ]
+    },
+    "interaction": {
+      "type": "select",
+      "title": "会话与工具栏悬停动效",
+      "default": "on",
+      "options": [
+        {
+          "value": "on",
+          "label": "开启"
+        },
+        {
+          "value": "off",
+          "label": "关闭"
+        }
+      ]
+    },
+    "theme": {
+      "type": "select",
+      "title": "外观",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "跟随 Codex"
+        },
+        {
+          "value": "light",
+          "label": "昼 · 混凝土白"
+        },
+        {
+          "value": "dark",
+          "label": "夜 · 深炭黑"
+        }
+      ]
+    },
+    "terrain": {
+      "type": "select",
+      "title": "地形等高线",
+      "default": "soft",
+      "options": [
+        {
+          "value": "soft",
+          "label": "淡描"
+        },
+        {
+          "value": "bold",
+          "label": "清晰"
+        },
+        {
+          "value": "off",
+          "label": "关闭"
+        }
+      ]
+    },
+    "accent": {
+      "type": "select",
+      "title": "操作标记",
+      "default": "yellow",
+      "options": [
+        {
+          "value": "yellow",
+          "label": "信号黄"
+        },
+        {
+          "value": "orange",
+          "label": "工程橙"
+        },
+        {
+          "value": "mint",
+          "label": "冰川青"
+        }
+      ]
+    },
+    "typeface": {
+      "type": "select",
+      "title": "界面与正文字体",
+      "default": "harmony",
+      "options": [
+        {
+          "value": "harmony",
+          "label": "HarmonyOS Sans SC（本机）"
+        },
+        {
+          "value": "classic",
+          "label": "原有字体"
+        }
+      ]
+    },
+    "glass": {
+      "type": "select",
+      "title": "武陵玻璃效果",
+      "default": "on",
+      "options": [
+        {
+          "value": "on",
+          "label": "均衡 · 70% 磨砂 + 30% 通透"
+        },
+        {
+          "value": "soft",
+          "label": "磨砂玻璃 · 柔和（v2.4）"
+        },
+        {
+          "value": "clear",
+          "label": "液态玻璃 · 通透（v2.5）"
+        },
+        {
+          "value": "off",
+          "label": "关闭，使用纯色"
+        }
+      ]
+    },
+    "wulingDesign": {
+      "type": "select",
+      "title": "武陵版式",
+      "default": "hall",
+      "options": [
+        {
+          "value": "hall",
+          "label": "青瓷屏扇 · 文润阁灵感"
+        },
+        {
+          "value": "plain",
+          "label": "简洁 · v2.5.1"
+        }
+      ]
+    }
+  }
+}
