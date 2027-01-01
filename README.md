@@ -1,28 +1,32 @@
 # 终末地终端 · Codex Endfield
 
-为 Windows 版 Codex Desktop 制作的 Codex++ 本地皮肤。按 **Alt + Shift + W**，在帝江号的轨道终端和武陵的青瓷书页之间切换。两套主题都支持浅色、深色和跟随桌面端外观。
+Windows 版 Codex Desktop 的双主题皮肤，需通过 Codex++ 加载。按 **Alt + Shift + W** 切换帝江号与武陵，两套主题都支持浅色、深色和跟随系统。
 
-**[下载 v2.6.0 安装包](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.6.0.zip)** · [双主题宣传片 · 24 秒 / 1080p](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.6.0.mp4) · [安装说明](#安装) · [快捷键](#快捷键)
+**[下载 v2.12.1 安装包](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.12.1.zip)** · [安装说明](#安装) · [快捷键](#快捷键)
 
-## 帝江号 · 轨道接入
+[观看宣传片 · 60 秒 / 1080p](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.12.1-Promo.mp4) · [中文字幕](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.12.1-Promo.zh-CN.srt) · [静音开场 · 10 秒](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/GPT-Transit-2.12.1.mp4)
 
-信号黄沿着标题栏、会话边缘和模型菜单标出当前操作。浅色用灰白底衬出等高线，深色将地图压到炭黑背景里，保留醒目的滑杆和切角。侧栏的点阵地球是重播按钮，点击即可观看从轨道到双螺旋的十秒开场。
+## 帝江号 · 研发通讯
+
+信号黄标出标题与操作位置，等高线铺在阅读区两侧。点击侧栏 EF 标头即可重播开场。拓展设置中可调整等高线浓度、改用工程橙或冰川青，也可切换到旧版封面。
 
 | 帝江号 · 昼 | 帝江号 · 夜 |
 | --- | --- |
-| ![帝江号浅色，点阵地球与等高线](./dijiang-light.png) | ![帝江号深色，展开思考强度菜单](./dijiang-dark.png) |
+| ![帝江号浅色](./dijiang-light.png) | ![帝江号深色](./dijiang-dark.png) |
 
-在拓展设置中，可以调节等高线浓度，也可以把信号黄换成工程橙或冰川青。
+## 武陵 · 畅游指南
 
-## 武陵 · 青瓷屏扇
-
-武陵参考[杭州文润阁的青瓷屏扇与钢木构](https://hznews.hangzhou.com.cn/wghz/content/2025-03/19/content_8922552.htm)。切换昼夜时，方印旁的七片屏扇依次转动。暖白与梅子青转入深青和粉青，书脊式双线、标题标记和输入框四角随之换色。
+薄荷绿横线穿过标题，页边留有点阵与路线标记。会话在悬停或选中时亮起，输入框保留常驻轮廓。平面版关闭玻璃渲染，偏爱青瓷题签、青瓷屏扇或简洁布局时可在「武陵版式」中切换。
 
 | 武陵 · 昼 | 武陵 · 夜 |
 | --- | --- |
-| ![武陵浅色，方印与青瓷屏扇](./wuling-light.png) | ![武陵深色，展开思考强度菜单](./wuling-dark.png) |
+| ![武陵浅色](./wuling-light.png) | ![武陵深色与思考强度菜单](./wuling-dark.png) |
 
-在「武陵版式」中可以切回简洁布局。玻璃效果支持均衡、柔和、通透和纯色，默认采用七成磨砂和三成通透。
+## v2.12.1 更新
+
+- 新开场从 GPT 切入帝江号装配和武陵路线。顶板使用原创 OMV DIJIANG 字标，非官方舰徽。
+- 宣传片采用原创电子配乐，插件内的开场保持静音。
+- 两种会话都支持标题悬停与运行流光，侧栏功能入口有独立的按压反馈。
 
 > 本项目为非官方同人设计。截图与宣传片使用本地模拟界面，实际显示随桌面端版本和本机字体略有差异。宣传片中的剪辑转场与音效仅用于展示，插件开场为无声视频。
 
@@ -102,7 +106,7 @@
 
 ## 分享与许可
 
-开场采用[HAKAMORI](https://github.com/suzukinana02/HAKAMORI) 项目中的 assets/emblem.svg，标志权利归原作者，不在本插件 MIT 授权范围内。地球点阵由该项目的 Natural Earth 陆地轮廓生成。最初采用实时绘制，2.1 起改为预渲染。
+旧版开场曾采用[HAKAMORI](https://github.com/suzukinana02/HAKAMORI) 项目中的 assets/emblem.svg，标志权利归原作者，不在本插件 MIT 授权范围内。旧版地球点阵由该项目的 Natural Earth 陆地轮廓生成。最初采用实时绘制，2.1 起改为预渲染。
 
 可以直接分享原 ZIP。renderer.js 与 codexpp.json 采用 MIT 许可。Saira 字体采用 SIL OFL 1.1，随附授权见 assets/Saira-OFL.txt。等高线由插件本地绘制。无网络请求，无后台服务。界面依赖 Codex 桌面端的元素标记，版本更新后局部样式可能需要调整。
 

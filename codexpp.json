@@ -1,8 +1,8 @@
 {
   "id": "codex-endfield",
   "name": "终末地终端 · Endfield",
-  "version": "2.6.0",
-  "description": "武陵 · 青瓷屏扇 / 帝江号。日夜双色，细线版框与屏扇动效。Alt + Shift + W 切换。",
+  "version": "2.12.1",
+  "description": "帝江号 · 研发通讯 / 武陵 · 畅游指南。Alt + Shift + W 切换。",
   "engines": {
     "codexpp": 1
   },
@@ -15,7 +15,7 @@
   "config": {
     "opening": {
       "type": "select",
-      "title": "HAKAMORI 启动动画 · Alt + Shift + H 重播",
+      "title": "GPT 双城启动动画 · Alt + Shift + H 重播",
       "default": "on",
       "options": [
         {
@@ -141,8 +141,16 @@
     "wulingDesign": {
       "type": "select",
       "title": "武陵版式",
-      "default": "hall",
+      "default": "guide",
       "options": [
+        {
+          "value": "guide",
+          "label": "畅游指南 · 薄荷绿平面版"
+        },
+        {
+          "value": "edition",
+          "label": "青瓷题签 · 前瞻与生息演算"
+        },
         {
           "value": "hall",
           "label": "青瓷屏扇 · 文润阁灵感"
@@ -150,6 +158,40 @@
         {
           "value": "plain",
           "label": "简洁 · v2.5.1"
+        }
+      ]
+    },
+    "dijiangDesign": {
+      "type": "select",
+      "title": "帝江号版式",
+      "default": "engineering",
+      "options": [
+        {
+          "value": "engineering",
+          "label": "研发通讯 · EF 简洁标头"
+        },
+        {
+          "value": "dispatch",
+          "label": "研发通讯 · 信号黄"
+        },
+        {
+          "value": "orbit",
+          "label": "轨道接入 · 经典"
+        }
+      ]
+    },
+    "runningTitle": {
+      "type": "select",
+      "title": "运行中会话标题流光补全",
+      "default": "on",
+      "options": [
+        {
+          "value": "on",
+          "label": "两种会话"
+        },
+        {
+          "value": "off",
+          "label": "交给其他拓展"
         }
       ]
     }
