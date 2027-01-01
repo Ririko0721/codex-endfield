@@ -6,6 +6,16 @@ Windows 版 Codex Desktop 的双主题皮肤，需通过 Codex++ 加载。按 **
 
 [观看宣传片 · 60 秒 / 1080p](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.12.1-Promo.mp4) · [中文字幕](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.12.1-Promo.zh-CN.srt) · [静音开场 · 10 秒](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/GPT-Transit-2.12.1.mp4)
 
+## DeepSeek Harness 版
+
+**[下载 DSH v1.0.2 安装包](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/DeepSeek-Harness-Endfield-1.0.2.zip)** · [安装、卸载与快捷键](./deepseek-harness/dsh-endfield/README.md) · [源码](./deepseek-harness/)
+
+适配 Windows 桌面版 0.4.0-rc.2，独立加载，无需 Codex++。本次补齐了武陵对话区的点阵与路线标记、消息气泡、标题和输入框细节。安装需要 Node.js 18 或以上版本。
+
+---
+
+以下为 Codex 版展示与使用说明。
+
 ## 帝江号 · 研发通讯
 
 信号黄标出标题与操作位置，等高线铺在阅读区两侧。点击侧栏 EF 标头即可重播开场。拓展设置中可调整等高线浓度、改用工程橙或冰川青，也可切换到旧版封面。
