@@ -1,18 +1,26 @@
 # 终末地终端 · Codex Endfield
 
-Windows 版 Codex Desktop 的双主题皮肤，需通过 Codex++ 加载。按 **Alt + Shift + W** 切换帝江号与武陵，两套主题都支持浅色、深色和跟随系统。
+Windows 版 Codex Desktop 的三主题皮肤，需通过 Codex++ 加载。按 **Alt + Shift + W** 依次切换帝江号、武陵和桔子。三套主题都支持浅色、深色和跟随系统。
 
-**[下载 v2.12.1 安装包](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.12.1.zip)** · [安装说明](#安装) · [快捷键](#快捷键)
+**[下载 v2.15.3 安装包](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.15.3.zip)** · [安装说明](#安装) · [快捷键](#快捷键)
 
 [观看宣传片 · 60 秒 / 1080p](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.12.1-Promo.mp4) · [中文字幕](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/Codex-Endfield-2.12.1-Promo.zh-CN.srt) · [静音开场 · 10 秒](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/GPT-Transit-2.12.1.mp4)
 
 ## DeepSeek Harness 版
 
-**[下载 DSH v1.0.2 安装包](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/DeepSeek-Harness-Endfield-1.0.2.zip)** · [安装、卸载与快捷键](./deepseek-harness/dsh-endfield/README.md) · [源码](./deepseek-harness/)
+**[下载 DSH v1.3.2 安装包](https://github.com/Ririko0721/codex-endfield/raw/refs/heads/main/DeepSeek-Harness-Endfield-1.3.2.zip)** · [安装、卸载与快捷键](./deepseek-harness/dsh-endfield/README.md) · [源码](./deepseek-harness/)
 
-适配 Windows 桌面版 0.4.0-rc.2，独立加载，无需 Codex++。本次补齐了武陵对话区的点阵与路线标记、消息气泡、标题和输入框细节。安装需要 Node.js 18 或以上版本。
+适配 Windows 桌面版 0.4.0-rc.2，独立加载，无需 Codex++。在「主题」面板切换三套外观，选择气泡或设置本地背景。安装需要 Node.js 18 或以上版本。
 
 ---
+
+## 桔子 · 旅行小记
+
+白天，沿着海岸开向阳光和白帆。入夜，海湾换成暮紫色，流星从车窗前划过。两端的侧栏横幅都去掉了中英文字，保留橙片、小车和海岸线。
+
+![桔子昼夜横幅](./citrus-banner.png)
+
+点击「主题」查看大图，选择六款消息气泡之一，也可以添加本地背景图并调整透明度。灵感来自《明日方舟》[直到大地变成一颗酸橙](https://prts.wiki/w/夏活2026/活动公告)与 ignoredone 的[设计录屏](https://www.bilibili.com/video/BV1SCu86oE3N/)。
 
 以下为 Codex 版展示与使用说明。
 
@@ -44,7 +52,7 @@ Windows 版 Codex Desktop 的双主题皮肤，需通过 Codex++ 加载。按 **
 
 | 快捷键 | 功能 |
 | --- | --- |
-| Alt + Shift + W | 切换帝江号与武陵 |
+| Alt + Shift + W | 依次切换帝江号、武陵和桔子 |
 | Alt + Shift + D | 切换浅色与深色 |
 | Alt + Shift + H | 重播 1080p 开场，按 Esc 跳过 |
 | Alt + Shift + E | 临时停用或恢复皮肤 |
@@ -58,11 +66,11 @@ Windows 版 Codex Desktop 的双主题皮肤，需通过 Codex++ 加载。按 **
 
 ## 开场、字体与动效
 
-两种风格共用 10 秒的 1080p 离线开场。主窗口创建后 45 秒内首次加载拓展时会自动播放，也可在设置中改为仅手动播放。点击画面或按 Esc 跳过。开场进度与程序加载进度相互独立。
+三种风格共用 10 秒的 1080p 离线开场。主窗口创建后 45 秒内首次加载拓展时会自动播放，也可在设置中改为仅手动播放。点击画面或按 Esc 跳过。开场进度与程序加载进度相互独立。
 
 在本地拓展设置里可以关闭会话与工具栏悬停动效。开启系统的减少动态效果后，开场只短暂显示静态徽标。
 
-两种风格都优先使用本机 HarmonyOS Sans SC（鸿蒙黑体），缺少时回退至可用的思源系或微软雅黑字体。可在「界面与正文字体」中恢复原有字体。代码和终端继续沿用原有的等宽排版。分享包不携带字库，其他电脑可从[华为开发者网站](https://developer.huawei.com/consumer/en/doc/doccenter-ux-design/font-0000001828772001/)获取官方原版并安装，然后重新打开 Codex。HarmonyOS Sans 字体版权归 Huawei Device Co., Ltd. 所有，适用随附的 HarmonyOS-Sans-LICENSE.txt。
+三种风格都优先使用本机 HarmonyOS Sans SC（鸿蒙黑体），缺少时回退至可用的思源系或微软雅黑字体。可在「界面与正文字体」中恢复原有字体。代码和终端继续沿用原有的等宽排版。分享包不携带字库，其他电脑可从[华为开发者网站](https://developer.huawei.com/consumer/en/doc/doccenter-ux-design/font-0000001828772001/)获取官方原版并安装，然后重新打开 Codex。HarmonyOS Sans 字体版权归 Huawei Device Co., Ltd. 所有，适用随附的 HarmonyOS-Sans-LICENSE.txt。
 
 <details>
 <summary>版本记录与使用提示</summary>
@@ -87,7 +95,7 @@ Windows 版 Codex Desktop 的双主题皮肤，需通过 Codex++ 加载。按 **
 
 武陵的标题栏、输入框、选择器和菜单加入了玻璃效果。正文层保持清晰。使用「武陵玻璃效果」开关可切回 2.3 的纯色外观。系统要求减少透明度或不支持背景模糊时会自动使用纯色。
 
-两种风格都优先使用本机 HarmonyOS Sans SC（鸿蒙黑体），缺少时回退至可用的思源系或微软雅黑字体。可在「界面与正文字体」中恢复原有字体。代码和终端继续沿用原有的等宽排版。分享包不携带字库，其他电脑可从[华为开发者网站](https://developer.huawei.com/consumer/en/doc/doccenter-ux-design/font-0000001828772001/)获取官方原版并安装，然后重新打开 Codex。HarmonyOS Sans 字体版权归 Huawei Device Co., Ltd. 所有，适用随附的 HarmonyOS-Sans-LICENSE.txt。
+三种风格都优先使用本机 HarmonyOS Sans SC（鸿蒙黑体），缺少时回退至可用的思源系或微软雅黑字体。可在「界面与正文字体」中恢复原有字体。代码和终端继续沿用原有的等宽排版。分享包不携带字库，其他电脑可从[华为开发者网站](https://developer.huawei.com/consumer/en/doc/doccenter-ux-design/font-0000001828772001/)获取官方原版并安装，然后重新打开 Codex。HarmonyOS Sans 字体版权归 Huawei Device Co., Ltd. 所有，适用随附的 HarmonyOS-Sans-LICENSE.txt。
 
 10 秒无声开场由原始绘制代码重新渲染为 1920 × 1080、30 帧每秒的 VP9 视频。按 Alt + Shift + H 重播。实际流畅度取决于设备负载及解码能力。
 

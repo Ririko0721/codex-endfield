@@ -1,8 +1,8 @@
 {
   "id": "codex-endfield",
   "name": "终末地终端 · Endfield",
-  "version": "2.12.1",
-  "description": "帝江号 · 研发通讯 / 武陵 · 畅游指南。Alt + Shift + W 切换。",
+  "version": "2.15.3",
+  "description": "帝江号 · 武陵 · 桔子旅行小记。Alt + Shift + W 切换。",
   "engines": {
     "codexpp": 1
   },
